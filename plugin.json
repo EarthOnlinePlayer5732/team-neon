@@ -1,0 +1,18 @@
+{
+  "name": "team",
+  "displayName": "Team (Neon)",
+  "version": "1.0.0",
+  "description": "High-rigor multi-agent engineering & research team (/team) that inherits your active model (Gemini 4 Neon) across every role, with adaptive S/M/L tiers, adversarial Critic/Challenger/Auditor gates, anti-cheating audits, failure ledgers, checkpoint resume, and optional live Swarm board mode.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "WeiYeWhiteGoose",
+    "url": "https://github.com/EarthOnlinePlayer5732"
+  },
+  "homepage": "https://github.com/EarthOnlinePlayer5732/team-neon",
+  "repository": "https://github.com/EarthOnlinePlayer5732/team-neon",
+  "suggestedPrompts": [
+    "/team Build a well-tested module with adversarial verification",
+    "/team [board] Run a multi-agent team on the live Swarm board",
+    "/team [fast] [skip-interview] Implement and verify a focused feature"
+  ]
+}

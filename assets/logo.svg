@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Team (Neon) Logo">
+  <defs>
+    <linearGradient id="tn-grad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="55%" stop-color="#5B7CFF"/>
+      <stop offset="100%" stop-color="#B84DFF"/>
+    </linearGradient>
+    <linearGradient id="tn-shield" x1="44" y1="38" x2="84" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#7C4DFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#0F172A" stroke="url(#tn-grad)" stroke-width="4"/>
+  <g stroke="url(#tn-grad)" stroke-width="3" stroke-linecap="round" opacity="0.9">
+    <line x1="64" y1="26" x2="96" y2="45"/>
+    <line x1="96" y1="45" x2="96" y2="83"/>
+    <line x1="96" y1="83" x2="64" y2="102"/>
+    <line x1="64" y1="102" x2="32" y2="83"/>
+    <line x1="32" y1="83" x2="32" y2="45"/>
+    <line x1="32" y1="45" x2="64" y2="26"/>
+    <line x1="64" y1="26" x2="64" y2="44"/>
+    <line x1="96" y1="45" x2="80" y2="54"/>
+    <line x1="32" y1="45" x2="48" y2="54"/>
+    <line x1="96" y1="83" x2="78" y2="74"/>
+    <line x1="32" y1="83" x2="50" y2="74"/>
+  </g>
+  <path d="M64 42 L82 50 V66 C82 77 74 85 64 89 C54 85 46 77 46 66 V50 Z" fill="url(#tn-shield)" fill-opacity="0.22" stroke="url(#tn-shield)" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M56.5 65.5 L62 71 L73 59" fill="none" stroke="#E0F7FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="64" cy="26" r="5.5" fill="#00E5FF"/>
+  <circle cx="96" cy="45" r="5.5" fill="#4C9BFF"/>
+  <circle cx="96" cy="83" r="5.5" fill="#8C6BFF"/>
+  <circle cx="64" cy="102" r="5.5" fill="#B84DFF"/>
+  <circle cx="32" cy="83" r="5.5" fill="#7D72FF"/>
+  <circle cx="32" cy="45" r="5.5" fill="#2AD4FF"/>
+</svg>
