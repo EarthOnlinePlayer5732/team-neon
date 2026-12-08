@@ -148,6 +148,12 @@ Templates live in [`skills/team/references/templates.md`](./skills/team/referenc
 
 ---
 
+## Community & Links
+
+- [LINUX DO](https://linux.do/) — Where possible begins. A welcoming tech community for developers and open-source enthusiasts.
+
+---
+
 ## License
 
 [MIT](./LICENSE)

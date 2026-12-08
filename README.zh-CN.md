@@ -148,6 +148,12 @@ git -C ~/.gemini/config/plugins/team pull --ff-only
 
 ---
 
+## 社区与友链
+
+- [LINUX DO](https://linux.do/) — 真诚、友善、团结、专业，共建你我引以为荣之社区。
+
+---
+
 ## 许可证
 
 [MIT](./LICENSE)
